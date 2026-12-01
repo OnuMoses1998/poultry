@@ -1,0 +1,12 @@
+<!doctype html><html lang="en" class="h-full"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>Roles · PoultryBook</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/css/app.css"/>
+</head><body class="flex h-full min-h-dvh items-center justify-center bg-page font-sans text-ink">
+<div class="relative h-full max-h-[840px] min-h-0 w-full max-w-[420px] overflow-hidden rounded-[20px] border border-edge bg-card max-[440px]:max-h-none max-[440px]:rounded-none max-[440px]:border-0">
+<main class="absolute inset-0 flex flex-col overflow-y-auto px-[22px] pb-[calc(24px+env(safe-area-inset-bottom,0px))] pt-[calc(22px+env(safe-area-inset-top,0px))]">
+<div class="text-center text-xl font-bold">Roles</div><p class="mb-3.5 mt-1 text-center text-sm text-muted">manage worker roles on your farm</p>
+<form id="f" class="flex flex-col"><div class="flex gap-2.5"><input class="in" name="name" placeholder="New role name"/><button class="btn mt-0 !w-24 flex-none" type="submit">＋ Add</button></div><div class="er"></div></form>
+<div class="mb-2 mt-1 text-xs font-semibold uppercase tracking-wide text-muted" id="cnt">Roles</div><div id="list"><p class="text-center text-sm text-muted">Loading…</p></div>
+</main></div><script type="module" src="/js/roles.js"></script></body></html>
